@@ -15,7 +15,7 @@ title: [Capitalized post title]
 layout: post
 permalink: /blog/[Lowercase post title excluding spaces].html
 author: [Your GitHub username]
-category: [Please use 'General' or 'Tutorials']
+category: [Please use 'General', 'Tutorials' or 'Project-Feature']
 ---
 ```
 Make sure to place this metadata, _including_ the dashes, at the **very beginning of the file before anything else**. The Jekyll file naming scheme is **not required**. Just name the file the same as the capitalized post title.
